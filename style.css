@@ -1,0 +1,231 @@
+/* Reset básico */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+/* Corpo do site */
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+}
+
+/* MENU */
+
+#inicio {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background: #222;
+  color: white;
+  text-align: center;
+}
+
+#inicio a {
+  margin-top: 20px;
+  padding: 10px 20px;
+  background: #00bcd4;
+  color: white;
+  text-decoration: none;
+}
+
+nav {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    background: #333;
+    padding: 15px;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    margin: 0 15px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #00bcd4;
+}
+
+
+/* SEÇÕES */
+section {
+    padding: 80px 20px;
+    min-height: 100vh;
+}
+
+/* Para não ficar escondido atrás do menu */
+#sobre {
+    margin-top: 60px;
+}
+
+/* Cores diferentes para cada seção */
+#sobre {
+    background: #f4f4f4;
+}
+
+#formacao {
+    background: #e0f7fa;
+}
+
+#portfolio {
+    background: #fce4ec;
+}
+
+.projeto {
+  background: white;
+  padding: 15px;
+  margin: 10px auto;
+  max-width: 400px;
+  border-radius: 10px;
+}
+
+#contato {
+    background: #e8f5e9;
+}
+
+
+
+/* FORMULÁRIO */
+form {
+    max-width: 400px;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+}
+
+input,
+textarea {
+    margin-bottom: 10px;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+button {
+    padding: 10px;
+    background: #333;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #555;
+}
+
+/* Tema escuro */
+.dark {
+    background: #121212;
+    color: white;
+}
+
+.dark nav {
+    background: #000;
+}
+
+.dark section {
+    background: #1e1e1e !important;
+}
+
+.dark input,
+.dark textarea {
+    background: #333;
+    color: white;
+    border: 1px solid #555;
+}
+
+h2 {
+    margin-bottom: 20px;
+}
+
+p {
+    max-width: 600px;
+    margin: auto;
+    text-align: center;
+}
+
+.menu-icon {
+    display: none;
+    font-size: 24px;
+    color: white;
+    cursor: pointer;
+}
+
+/* Container dos links */
+.menu-links {
+    display: inline-block;
+}
+
+
+/* Responsividade */
+@media (max-width: 600px) {
+
+    section {
+        scroll-margin-top: 50px;
+    }
+
+    .menu-icon {
+        display: block;
+    }
+
+    .menu-links {
+        display: none;
+        flex-direction: column;
+        background: #333;
+    }
+
+    .menu-links a {
+        display: block;
+        margin: 10px 0;
+    }
+
+    .menu-links.active {
+        display: flex;
+    }
+}
+
+section {
+    transition: background 0.3s ease;
+}
+
+body {
+    padding-top: 70px;
+}
+
+a {
+  transition: 0.3s;
+}
+
+a:hover {
+  opacity: 0.7;
+}
+
+.contato-info {
+  margin-top: 40px;
+  text-align: center;
+}
+
+.formacao-container {
+  max-width: 600px;
+  margin: auto;
+  text-align: center;
+}
+
+.formacao-container ul {
+  list-style: none;
+  padding: 0;
+}
+
+.formacao-container li {
+  margin: 5px 0;
+}

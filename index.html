@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meu Portfólio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- Menu de Navegação -->
+    <nav>
+        <div class="menu-icon" onclick="toggleMenu()">☰</div>
+
+        <div class="menu-links" id="menu">
+            <a href="#sobre">Sobre mim</a>
+            <a href="#formacao">Formação</a>
+            <a href="#portfolio">Portfólio</a>
+            <a href="#contato">Contato</a>
+        </div>
+
+        <button id="temaBtn" onclick="trocarTema()">🌙</button>
+    </nav>
+
+    <!-- Seção Sobre -->
+
+    <section id="inicio">
+        <h1>Gabriel Fernandes</h1>
+        <p>Desenvolvedor Web em formação</p>
+        <p>Transformando ideias em soluções digitais com código.</p>
+        <a href="#contato">Entrar em contato</a>
+    </section>
+
+    <section id="sobre">
+        <h2>Sobre mim</h2>
+        <p>
+            Sou estudante de Engenharia de Software com foco em desenvolvimento web.
+            Tenho experiência prática na criação de sites utilizando HTML, CSS e JavaScript, incluindo projetos próprios
+            voltados para vendas online.
+        </p>
+
+        <p>
+            Atuo de forma autodidata, com forte interesse em tecnologia, automação e melhoria de processos.
+            Busco minha primeira oportunidade na área de TI para aplicar meus conhecimentos e evoluir profissionalmente.
+        </p>
+    </section>
+
+    <!-- Seção Formação -->
+    <section id="formacao">
+        <h2>Formação</h2>
+
+        <div class="formacao-container">
+
+            <p>
+                Engenharia de Software – UNINTER <br>
+                2º Semestre (Previsão de conclusão: 03/2029)
+            </p>
+
+            <p>
+                Curso em andamento: Desenvolvimento Web Full Stack com JavaScript e TypeScript (Udemy)
+            </p>
+            <p> Curso de Inglês - Em desenvolvimento (nível básico)</p>
+
+            <h3>Conhecimentos Técnicos</h3>
+            <ul>
+                <li>HTML, CSS e JavaScript</li>
+                <li>Git e versionamento de código</li>
+                <li>Python</li>
+                <li>Lógica de programação</li>
+            </ul>
+
+        </div>
+    </section>
+
+    <!-- Seção Portfólio -->
+    <section id="portfolio">
+        <h2>Portfólio</h2>
+
+        <div class="projeto">
+            <h3>Projeto de Vendas Online</h3>
+            <p>
+                Desenvolvimento de páginas web para venda de produtos, utilizando HTML, CSS e JavaScript.
+                Responsável pela estrutura do site, fluxo de pedidos, atendimento ao cliente e estratégias de
+                divulgação.
+            </p>
+        </div>
+    </section>
+
+    <!-- Seção Contato -->
+    <section id="contato">
+        <h2>Contato</h2>
+
+        <form id="form">
+            <input type="text" id="nome" placeholder="Seu nome">
+            <input type="email" id="email" placeholder="Seu email">
+            <textarea id="mensagem" placeholder="Sua mensagem"></textarea>
+            <button type="submit">Enviar</button>
+        </form>
+
+        <div class="contato-info">
+            <h3>Outras formas de contato</h3>
+            <p>Email: biel1502015@gmail.com</p>
+            <p>Telefone: (31) 99783-5923</p>
+            <p>Localização: Belo Horizonte - MG</p>
+        </div>
+
+    </section>
+
+    <!-- Ligação com o JS -->
+    <script src="script.js"></script>
+
+</body>
+
+</html>
